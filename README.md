@@ -84,10 +84,6 @@ Vous avez des questions ? Vous êtes journaliste ou partenaire potentiel ?
 
 ---
 
-) 
-     pour montrer aux investisseurs.
-     ========================================================= -->
----
 <p align="center">
   © 2026 ICM Technologies - Montréal, Québec.
 </p>
